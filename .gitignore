@@ -1,0 +1,7 @@
+
+__pycache__/
+*.pyc
+.DS_Store
+data/cars_clean.csv
+data/cars_features.csv
+.ipynb_checkpoints/
